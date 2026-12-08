@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-06T18:22:00Z",
+  "generatedAt": "2026-12-08T15:00:00Z",
+  "courseId": "ccna2",
+  "code": "CCNA 2 // SRWE v7.0",
+  "shortCode": "CCNA 2 (SRWE)",
+  "kicker": "CISCO NETACAD // SWITCHING, ROUTING & WIRELESS ESSENTIALS",
+  "heading": "CCNA 2 v7.0 Final Exam Bank",
   "courseTitle": "Cisco NetAcad CCNA 2 v7.0 — Switching, Routing, and Wireless Essentials (SRWE)",
+  "moduleNames": {
+    "1": "Basic Device Configuration",
+    "2": "Switching Concepts",
+    "3": "VLANs",
+    "4": "Inter-VLAN Routing",
+    "5": "STP Concepts",
+    "6": "EtherChannel",
+    "7": "DHCPv4",
+    "8": "SLAAC & DHCPv6",
+    "9": "FHRP Concepts",
+    "10": "LAN Security Concepts",
+    "11": "Switch Security Configuration",
+    "12": "WLAN Concepts",
+    "13": "WLAN Configuration",
+    "14": "Routing Concepts",
+    "15": "IP Static Routing",
+    "16": "Troubleshoot Static & Default Routes"
+  },
   "totalQuestions": 179,
   "totalImages": 49,
   "exams": [
@@ -79,6 +102,7 @@
   "questions": [
     {
       "id": "ccna2-q1",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -124,6 +148,7 @@
     },
     {
       "id": "ccna2-q2",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -138,7 +163,7 @@
         {
           "type": "image",
           "src": "./images/questions/Switching-Routing-and-Wireless-Essential-007c08ed512796.png",
-          "alt": "CCNA 2 SRWE Q2 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q2 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/Switching-Routing-and-Wireless-Essentials-Version-7.00-Final-Answers-2.png"
         }
       ],
@@ -169,6 +194,7 @@
     },
     {
       "id": "ccna2-q3",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -214,6 +240,7 @@
     },
     {
       "id": "ccna2-q4",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -252,6 +279,7 @@
     },
     {
       "id": "ccna2-q5",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -297,6 +325,7 @@
     },
     {
       "id": "ccna2-q6",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -335,6 +364,7 @@
     },
     {
       "id": "ccna2-q7",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -373,6 +403,7 @@
     },
     {
       "id": "ccna2-q8",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -387,7 +418,7 @@
         {
           "type": "image",
           "src": "./images/questions/i210895v1n1_210895-03a7d10f8aad78.jpg",
-          "alt": "CCNA 2 SRWE Q8 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q8 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/i210895v1n1_210895.jpg"
         }
       ],
@@ -418,6 +449,7 @@
     },
     {
       "id": "ccna2-q9",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 9 • Modules 7–9: DHCP & FHRP",
@@ -432,7 +464,7 @@
         {
           "type": "image",
           "src": "./images/questions/2020-01-31_201813-768x556-1-c8ee1fb200867e.png",
-          "alt": "CCNA 2 SRWE Q9 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q9 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_201813-768x556-1.png"
         }
       ],
@@ -463,6 +495,7 @@
     },
     {
       "id": "ccna2-q10",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -520,6 +553,7 @@
     },
     {
       "id": "ccna2-q11",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -558,6 +592,7 @@
     },
     {
       "id": "ccna2-q12",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -601,6 +636,7 @@
     },
     {
       "id": "ccna2-q13",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -640,7 +676,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA-2-v7-final-exam-answers-13-c9993a3f31faf4.png",
-          "alt": "CCNA 2 SRWE Q13 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q13 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-final-exam-answers-13.png"
         },
         {
@@ -670,6 +706,7 @@
     },
     {
       "id": "ccna2-q14",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -684,7 +721,7 @@
         {
           "type": "image",
           "src": "./images/questions/2020-01-31_202702-c55b76ecc7ddd2.png",
-          "alt": "CCNA 2 SRWE Q14 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q14 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-01-31_202702.png"
         }
       ],
@@ -715,6 +752,7 @@
     },
     {
       "id": "ccna2-q15",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -753,6 +791,7 @@
     },
     {
       "id": "ccna2-q16",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -792,7 +831,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA-2-v7-final-exam-answers-16-7395869d453343.png",
-          "alt": "CCNA 2 SRWE Q16 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q16 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-final-exam-answers-16.png"
         },
         {
@@ -822,6 +861,7 @@
     },
     {
       "id": "ccna2-q17",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -836,7 +876,7 @@
         {
           "type": "image",
           "src": "./images/questions/Switching-Routing-and-Wireless-Essential-dedded2ec3494d.png",
-          "alt": "CCNA 2 SRWE Q17 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q17 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/Switching-Routing-and-Wireless-Essentials-Version-7.00-Final-Answers-9.png"
         }
       ],
@@ -867,6 +907,7 @@
     },
     {
       "id": "ccna2-q18",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -905,6 +946,7 @@
     },
     {
       "id": "ccna2-q19",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -943,6 +985,7 @@
     },
     {
       "id": "ccna2-q20",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -981,6 +1024,7 @@
     },
     {
       "id": "ccna2-q21",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -1031,6 +1075,7 @@
     },
     {
       "id": "ccna2-q23",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -1084,6 +1129,7 @@
     },
     {
       "id": "ccna2-q24",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -1122,6 +1168,7 @@
     },
     {
       "id": "ccna2-q25",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1173,6 +1220,7 @@
     },
     {
       "id": "ccna2-q26",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1221,6 +1269,7 @@
     },
     {
       "id": "ccna2-q27",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1269,6 +1318,7 @@
     },
     {
       "id": "ccna2-q28",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -1307,6 +1357,7 @@
     },
     {
       "id": "ccna2-q29",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -1362,6 +1413,7 @@
     },
     {
       "id": "ccna2-q30",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -1400,6 +1452,7 @@
     },
     {
       "id": "ccna2-q31",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -1438,6 +1491,7 @@
     },
     {
       "id": "ccna2-q32",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -1452,7 +1506,7 @@
         {
           "type": "image",
           "src": "./images/questions/rx6-5add079c4886a0.png",
-          "alt": "CCNA 2 SRWE Q32 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q32 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/rx6.png"
         }
       ],
@@ -1483,6 +1537,7 @@
     },
     {
       "id": "ccna2-q33",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -1521,6 +1576,7 @@
     },
     {
       "id": "ccna2-q34",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1559,6 +1615,7 @@
     },
     {
       "id": "ccna2-q35",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1602,6 +1659,7 @@
     },
     {
       "id": "ccna2-q36",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1640,6 +1698,7 @@
     },
     {
       "id": "ccna2-q37",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -1678,6 +1737,7 @@
     },
     {
       "id": "ccna2-q38",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1716,6 +1776,7 @@
     },
     {
       "id": "ccna2-q39",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -1754,6 +1815,7 @@
     },
     {
       "id": "ccna2-q40",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -1802,6 +1864,7 @@
     },
     {
       "id": "ccna2-q41",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -1840,6 +1903,7 @@
     },
     {
       "id": "ccna2-q42",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -1854,7 +1918,7 @@
         {
           "type": "image",
           "src": "./images/questions/rx7-2911f242c7f49e.png",
-          "alt": "CCNA 2 SRWE Q42 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q42 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/rx7.png"
         }
       ],
@@ -1885,6 +1949,7 @@
     },
     {
       "id": "ccna2-q43",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -1937,7 +2002,7 @@
         {
           "type": "image",
           "src": "./images/questions/2021-11-15_105846-ans-2c49d19d8a2e27.jpg",
-          "alt": "CCNA 2 SRWE Q43 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q43 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2021-11-15_105846-ans.jpg"
         }
       ],
@@ -1945,6 +2010,7 @@
     },
     {
       "id": "ccna2-q44",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -1959,7 +2025,7 @@
         {
           "type": "image",
           "src": "./images/questions/rx9-e4c2b4b989acee.png",
-          "alt": "CCNA 2 SRWE Q44 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q44 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/rx9.png"
         }
       ],
@@ -1990,6 +2056,7 @@
     },
     {
       "id": "ccna2-q45",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -2004,7 +2071,7 @@
         {
           "type": "image",
           "src": "./images/questions/i232273v1n1_232273-dc4c58a9dc3139.png",
-          "alt": "CCNA 2 SRWE Q45 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q45 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/i232273v1n1_232273.png"
         }
       ],
@@ -2040,6 +2107,7 @@
     },
     {
       "id": "ccna2-q46",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -2078,6 +2146,7 @@
     },
     {
       "id": "ccna2-q47",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -2116,6 +2185,7 @@
     },
     {
       "id": "ccna2-q48",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -2154,6 +2224,7 @@
     },
     {
       "id": "ccna2-q49",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -2197,6 +2268,7 @@
     },
     {
       "id": "ccna2-q50",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -2235,6 +2307,7 @@
     },
     {
       "id": "ccna2-q51",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -2273,6 +2346,7 @@
     },
     {
       "id": "ccna2-q52",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -2311,6 +2385,7 @@
     },
     {
       "id": "ccna2-q53",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -2356,6 +2431,7 @@
     },
     {
       "id": "ccna2-q54",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -2370,7 +2446,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA-2-v7-exam-answers-596915cdc80e8a.png",
-          "alt": "CCNA 2 SRWE Q54 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q54 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-exam-answers.png"
         }
       ],
@@ -2411,6 +2487,7 @@
     },
     {
       "id": "ccna2-q55",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2459,6 +2536,7 @@
     },
     {
       "id": "ccna2-q56",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -2509,6 +2587,7 @@
     },
     {
       "id": "ccna2-q57",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2559,6 +2638,7 @@
     },
     {
       "id": "ccna2-q58",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -2602,6 +2682,7 @@
     },
     {
       "id": "ccna2-q59",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -2640,6 +2721,7 @@
     },
     {
       "id": "ccna2-q60",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2688,6 +2770,7 @@
     },
     {
       "id": "ccna2-q61",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -2702,7 +2785,7 @@
         {
           "type": "image",
           "src": "./images/questions/p23-1-218008a254888c.png",
-          "alt": "CCNA 2 SRWE Q61 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q61 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2017/03/p23-1.png"
         }
       ],
@@ -2733,6 +2816,7 @@
     },
     {
       "id": "ccna2-q62",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -2771,6 +2855,7 @@
     },
     {
       "id": "ccna2-q63",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2809,6 +2894,7 @@
     },
     {
       "id": "ccna2-q64",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -2823,7 +2909,7 @@
         {
           "type": "image",
           "src": "./images/questions/i246203v1n1_2107451-e17f05c8a993e0.jpg",
-          "alt": "CCNA 2 SRWE Q64 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q64 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/i246203v1n1_2107451.jpg"
         }
       ],
@@ -2854,6 +2940,7 @@
     },
     {
       "id": "ccna2-q65",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -2892,6 +2979,7 @@
     },
     {
       "id": "ccna2-q66",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2906,7 +2994,7 @@
         {
           "type": "image",
           "src": "./images/questions/46-0e3a8631d31f6b.jpg",
-          "alt": "CCNA 2 SRWE Q66 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q66 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2017/06/46.jpg"
         }
       ],
@@ -2947,6 +3035,7 @@
     },
     {
       "id": "ccna2-q67",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -2961,7 +3050,7 @@
         {
           "type": "image",
           "src": "./images/questions/hinh5-3810d998d03d45.png",
-          "alt": "CCNA 2 SRWE Q67 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q67 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2017/03/hinh5.png"
         }
       ],
@@ -2997,6 +3086,7 @@
     },
     {
       "id": "ccna2-q68",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -3035,6 +3125,7 @@
     },
     {
       "id": "ccna2-q69",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -3073,6 +3164,7 @@
     },
     {
       "id": "ccna2-q70",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -3111,6 +3203,7 @@
     },
     {
       "id": "ccna2-q71",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -3149,6 +3242,7 @@
     },
     {
       "id": "ccna2-q72",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -3192,6 +3286,7 @@
     },
     {
       "id": "ccna2-q73",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -3235,6 +3330,7 @@
     },
     {
       "id": "ccna2-q74",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -3249,7 +3345,7 @@
         {
           "type": "image",
           "src": "./images/questions/i223534v1n1_223534-001f9d087e823b.jpg",
-          "alt": "CCNA 2 SRWE Q74 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q74 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/i223534v1n1_223534.jpg"
         }
       ],
@@ -3280,6 +3376,7 @@
     },
     {
       "id": "ccna2-q75",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -3318,6 +3415,7 @@
     },
     {
       "id": "ccna2-q76",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -3361,6 +3459,7 @@
     },
     {
       "id": "ccna2-q77",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -3399,6 +3498,7 @@
     },
     {
       "id": "ccna2-q78",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -3437,6 +3537,7 @@
     },
     {
       "id": "ccna2-q79",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -3475,6 +3576,7 @@
     },
     {
       "id": "ccna2-q80",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 9 • Modules 7–9: DHCP & FHRP",
@@ -3513,6 +3615,7 @@
     },
     {
       "id": "ccna2-q81",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -3527,7 +3630,7 @@
         {
           "type": "image",
           "src": "./images/questions/sdsfr43f-a7c6c9e4e017a7.jpg",
-          "alt": "CCNA 2 SRWE Q81 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q81 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/sdsfr43f.jpg"
         }
       ],
@@ -3558,6 +3661,7 @@
     },
     {
       "id": "ccna2-q82",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -3606,6 +3710,7 @@
     },
     {
       "id": "ccna2-q83",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -3644,6 +3749,7 @@
     },
     {
       "id": "ccna2-q84",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -3682,6 +3788,7 @@
     },
     {
       "id": "ccna2-q85",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -3720,6 +3827,7 @@
     },
     {
       "id": "ccna2-q86",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -3734,7 +3842,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA-2-v7-Modules-5-6-Redundant-Networks-3b9e74b4f1215d.png",
-          "alt": "CCNA 2 SRWE Q86 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q86 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA-2-v7-Modules-5-6-Redundant-Networks-Exam.png"
         }
       ],
@@ -3765,6 +3873,7 @@
     },
     {
       "id": "ccna2-q87",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -3779,7 +3888,7 @@
         {
           "type": "image",
           "src": "./images/questions/i282902v1n1_Routing3-1-b0ef04e77c5f3c.png",
-          "alt": "CCNA 2 SRWE Q87 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q87 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/i282902v1n1_Routing3-1.png"
         }
       ],
@@ -3810,6 +3919,7 @@
     },
     {
       "id": "ccna2-q88",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -3848,6 +3958,7 @@
     },
     {
       "id": "ccna2-q89",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -3886,6 +3997,7 @@
     },
     {
       "id": "ccna2-q90",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -3924,6 +4036,7 @@
     },
     {
       "id": "ccna2-q91",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 9 • Modules 7–9: DHCP & FHRP",
@@ -3938,7 +4051,7 @@
         {
           "type": "image",
           "src": "./images/questions/i223091v1n1_223091-164cd5461bd42d.png",
-          "alt": "CCNA 2 SRWE Q91 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q91 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2019/12/i223091v1n1_223091.png"
         }
       ],
@@ -3969,6 +4082,7 @@
     },
     {
       "id": "ccna2-q92",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -4007,6 +4121,7 @@
     },
     {
       "id": "ccna2-q93",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4049,7 +4164,7 @@
         {
           "type": "image",
           "src": "./images/questions/1905334006-730bfab6c6dfa2.webp",
-          "alt": "CCNA 2 SRWE Q93 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q93 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2019/12/1905334006.webp"
         },
         {
@@ -4083,6 +4198,7 @@
     },
     {
       "id": "ccna2-q94",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4126,6 +4242,7 @@
     },
     {
       "id": "ccna2-q95",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4140,7 +4257,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA2-v7-Modules-1-4-Switching-Concepts-29e623cb5538ea.png",
-          "alt": "CCNA 2 SRWE Q95 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q95 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-44.png"
         }
       ],
@@ -4176,6 +4293,7 @@
     },
     {
       "id": "ccna2-q96",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4190,7 +4308,7 @@
         {
           "type": "image",
           "src": "./images/questions/CCNA2-v7-Modules-1-4-Switching-Concepts-3d20ef9f92ae0a.png",
-          "alt": "CCNA 2 SRWE Q96 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q96 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/CCNA2-v7-Modules-1-4-Switching-Concepts-VLANs-and-InterVLAN-Routing-Exam-Answers-74.png"
         }
       ],
@@ -4226,6 +4344,7 @@
     },
     {
       "id": "ccna2-q97",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4273,6 +4392,7 @@
     },
     {
       "id": "ccna2-q98",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -4311,6 +4431,7 @@
     },
     {
       "id": "ccna2-q99",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4325,7 +4446,7 @@
         {
           "type": "image",
           "src": "./images/questions/the-IP-addresses-of-the-default-gateway-a101128e5bd706.png",
-          "alt": "CCNA 2 SRWE Q99 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q99 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/the-IP-addresses-of-the-default-gateway-router-and-the-DNS-server-are-correct-what-is-the-configuration-pr.png"
         }
       ],
@@ -4356,6 +4477,7 @@
     },
     {
       "id": "ccna2-q100",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4370,7 +4492,7 @@
         {
           "type": "image",
           "src": "./images/questions/2017-07-05_183851-1-8626cceff2d254.jpg",
-          "alt": "CCNA 2 SRWE Q100 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q100 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2017/07/2017-07-05_183851-1.jpg"
         }
       ],
@@ -4411,6 +4533,7 @@
     },
     {
       "id": "ccna2-q101",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -4449,6 +4572,7 @@
     },
     {
       "id": "ccna2-q102",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -4487,6 +4611,7 @@
     },
     {
       "id": "ccna2-q103",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4525,6 +4650,7 @@
     },
     {
       "id": "ccna2-q104",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4573,6 +4699,7 @@
     },
     {
       "id": "ccna2-q105",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -4611,6 +4738,7 @@
     },
     {
       "id": "ccna2-q106",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4649,6 +4777,7 @@
     },
     {
       "id": "ccna2-q107",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -4697,6 +4826,7 @@
     },
     {
       "id": "ccna2-q108",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4740,7 +4870,7 @@
         {
           "type": "image",
           "src": "./images/questions/2021-11-16_223240-73d4ccf3e9331d.png",
-          "alt": "CCNA 2 SRWE Q108 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q108 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2021-11-16_223240.png"
         },
         {
@@ -4770,6 +4900,7 @@
     },
     {
       "id": "ccna2-q109",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -4808,6 +4939,7 @@
     },
     {
       "id": "ccna2-q110",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -4846,6 +4978,7 @@
     },
     {
       "id": "ccna2-q111",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 7 • Modules 7–9: DHCP & FHRP",
@@ -4884,6 +5017,7 @@
     },
     {
       "id": "ccna2-q112",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -4939,6 +5073,7 @@
     },
     {
       "id": "ccna2-q113",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -4977,6 +5112,7 @@
     },
     {
       "id": "ccna2-q114",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -5015,6 +5151,7 @@
     },
     {
       "id": "ccna2-q115",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 6 • Modules 5–6: STP & EtherChannel",
@@ -5029,7 +5166,7 @@
         {
           "type": "image",
           "src": "./images/questions/i221267v1n1_item2-990575fd2d13c2.jpg",
-          "alt": "CCNA 2 SRWE Q115 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q115 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2017/03/i221267v1n1_item2.jpg"
         }
       ],
@@ -5065,6 +5202,7 @@
     },
     {
       "id": "ccna2-q116",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 9 • Modules 7–9: DHCP & FHRP",
@@ -5099,7 +5237,7 @@
         {
           "type": "image",
           "src": "./images/questions/2020-04-28_074010-4d54f2baf42a89.jpg",
-          "alt": "CCNA 2 SRWE Q116 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q116 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-04-28_074010.jpg"
         },
         {
@@ -5125,6 +5263,7 @@
     },
     {
       "id": "ccna2-q117",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -5163,6 +5302,7 @@
     },
     {
       "id": "ccna2-q118",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -5177,7 +5317,7 @@
         {
           "type": "image",
           "src": "./images/questions/2020-04-28_073221-bcc310b4057448.jpg",
-          "alt": "CCNA 2 SRWE Q118 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q118 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2020-04-28_073221.jpg"
         }
       ],
@@ -5208,6 +5348,7 @@
     },
     {
       "id": "ccna2-q119",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 16 • Modules 14–16: Static Routing",
@@ -5246,6 +5387,7 @@
     },
     {
       "id": "ccna2-q120",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5284,6 +5426,7 @@
     },
     {
       "id": "ccna2-q121",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -5322,6 +5465,7 @@
     },
     {
       "id": "ccna2-q122-v1",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5375,6 +5519,7 @@
     },
     {
       "id": "ccna2-q122-v2",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5428,6 +5573,7 @@
     },
     {
       "id": "ccna2-q122-v3",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5481,6 +5627,7 @@
     },
     {
       "id": "ccna2-q122-v4",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5534,6 +5681,7 @@
     },
     {
       "id": "ccna2-q122-v5",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5587,6 +5735,7 @@
     },
     {
       "id": "ccna2-q122-v6",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5640,6 +5789,7 @@
     },
     {
       "id": "ccna2-q122-v7",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5693,6 +5843,7 @@
     },
     {
       "id": "ccna2-q123",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5741,6 +5892,7 @@
     },
     {
       "id": "ccna2-q124",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 4 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5755,7 +5907,7 @@
         {
           "type": "image",
           "src": "./images/questions/2021-12-19_221231-9e705f604b2ca7.jpg",
-          "alt": "CCNA 2 SRWE Q124 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q124 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/2021-12-19_221231.jpg"
         }
       ],
@@ -5786,6 +5938,7 @@
     },
     {
       "id": "ccna2-q125",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -5824,6 +5977,7 @@
     },
     {
       "id": "ccna2-q126",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -5867,6 +6021,7 @@
     },
     {
       "id": "ccna2-q127",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -5881,7 +6036,7 @@
         {
           "type": "image",
           "src": "./images/questions/i282171v1n1_282171-d12583c6d102d9.png",
-          "alt": "CCNA 2 SRWE Q127 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q127 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/i282171v1n1_282171.png"
         }
       ],
@@ -5912,6 +6067,7 @@
     },
     {
       "id": "ccna2-q128",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -5950,6 +6106,7 @@
     },
     {
       "id": "ccna2-q129",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -5993,6 +6150,7 @@
     },
     {
       "id": "ccna2-q130",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6007,7 +6165,7 @@
         {
           "type": "image",
           "src": "./images/questions/i245718v1n1_1-de6244b8241899.png",
-          "alt": "CCNA 2 SRWE Q130 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q130 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2020/01/i245718v1n1_1.png"
         }
       ],
@@ -6043,6 +6201,7 @@
     },
     {
       "id": "ccna2-q131-v1",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6081,6 +6240,7 @@
     },
     {
       "id": "ccna2-q131-v2",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6119,6 +6279,7 @@
     },
     {
       "id": "ccna2-q132",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6157,6 +6318,7 @@
     },
     {
       "id": "ccna2-q133",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -6195,6 +6357,7 @@
     },
     {
       "id": "ccna2-q134",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 16 • Modules 14–16: Static Routing",
@@ -6233,6 +6396,7 @@
     },
     {
       "id": "ccna2-q135",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6276,6 +6440,7 @@
     },
     {
       "id": "ccna2-q136",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6314,6 +6479,7 @@
     },
     {
       "id": "ccna2-q138",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 16 • Modules 14–16: Static Routing",
@@ -6352,6 +6518,7 @@
     },
     {
       "id": "ccna2-q139",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -6390,6 +6557,7 @@
     },
     {
       "id": "ccna2-q140",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -6428,6 +6596,7 @@
     },
     {
       "id": "ccna2-q141",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6442,7 +6611,7 @@
         {
           "type": "image",
           "src": "./images/questions/i211586v1n1_Question-5-655784609586c4.png",
-          "alt": "CCNA 2 SRWE Q141 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q141 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2016/02/i211586v1n1_Question-5.png"
         }
       ],
@@ -6473,6 +6642,7 @@
     },
     {
       "id": "ccna2-q142",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -6511,6 +6681,7 @@
     },
     {
       "id": "ccna2-q143",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -6549,6 +6720,7 @@
     },
     {
       "id": "ccna2-q144",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -6592,6 +6764,7 @@
     },
     {
       "id": "ccna2-q145",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -6630,6 +6803,7 @@
     },
     {
       "id": "ccna2-q146",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -6644,7 +6818,7 @@
         {
           "type": "image",
           "src": "./images/questions/2020-01-17_100010-e9d293a6bdfd6e.jpg",
-          "alt": "CCNA 2 SRWE Q146 Topology Exhibit",
+          "alt": "CCNA 2 (SRWE) Q146 Topology Exhibit",
           "originalUrl": "https://itexamanswers.net/wp-content/uploads/2019/12/2020-01-17_100010.jpg"
         }
       ],
@@ -6675,6 +6849,7 @@
     },
     {
       "id": "ccna2-q147",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6713,6 +6888,7 @@
     },
     {
       "id": "ccna2-q148",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 16 • Modules 14–16: Static Routing",
@@ -6751,6 +6927,7 @@
     },
     {
       "id": "ccna2-q149",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -6789,6 +6966,7 @@
     },
     {
       "id": "ccna2-q150",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6827,6 +7005,7 @@
     },
     {
       "id": "ccna2-q151",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -6865,6 +7044,7 @@
     },
     {
       "id": "ccna2-q152",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 16 • Modules 14–16: Static Routing",
@@ -6903,6 +7083,7 @@
     },
     {
       "id": "ccna2-q153",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 1 • Modules 1–4: VLANs & Inter-VLAN",
@@ -6941,6 +7122,7 @@
     },
     {
       "id": "ccna2-q154",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -6979,6 +7161,7 @@
     },
     {
       "id": "ccna2-q155",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",
@@ -7017,6 +7200,7 @@
     },
     {
       "id": "ccna2-q156",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -7055,6 +7239,7 @@
     },
     {
       "id": "ccna2-q157",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -7093,6 +7278,7 @@
     },
     {
       "id": "ccna2-q158",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -7131,6 +7317,7 @@
     },
     {
       "id": "ccna2-q159",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 14 • Modules 14–16: Static Routing",
@@ -7174,6 +7361,7 @@
     },
     {
       "id": "ccna2-q160",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -7212,6 +7400,7 @@
     },
     {
       "id": "ccna2-q161",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 10 • Modules 10–13: L2 Security & WLANs",
@@ -7250,6 +7439,7 @@
     },
     {
       "id": "ccna2-q162",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -7288,6 +7478,7 @@
     },
     {
       "id": "ccna2-q163",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 9 • Modules 7–9: DHCP & FHRP",
@@ -7326,6 +7517,7 @@
     },
     {
       "id": "ccna2-q164",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -7364,6 +7556,7 @@
     },
     {
       "id": "ccna2-q165",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 2 • Modules 1–4: VLANs & Inter-VLAN",
@@ -7402,6 +7595,7 @@
     },
     {
       "id": "ccna2-q166",
+      "courseId": "ccna2",
       "examId": "srwe-block-1-4",
       "examTitle": "Modules 1 – 4: Switching Concepts, VLANs, and Inter-VLAN Routing",
       "shortExamTitle": "Mod 3 • Modules 1–4: VLANs & Inter-VLAN",
@@ -7440,6 +7634,7 @@
     },
     {
       "id": "ccna2-q167",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -7478,6 +7673,7 @@
     },
     {
       "id": "ccna2-q168",
+      "courseId": "ccna2",
       "examId": "srwe-block-14-16",
       "examTitle": "Modules 14 – 16: Routing Concepts and IP Static Routing",
       "shortExamTitle": "Mod 15 • Modules 14–16: Static Routing",
@@ -7516,6 +7712,7 @@
     },
     {
       "id": "ccna2-q169",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -7559,6 +7756,7 @@
     },
     {
       "id": "ccna2-q170",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 11 • Modules 10–13: L2 Security & WLANs",
@@ -7597,6 +7795,7 @@
     },
     {
       "id": "ccna2-q171",
+      "courseId": "ccna2",
       "examId": "srwe-block-7-9",
       "examTitle": "Modules 7 – 9: Available and Reliable Networks (DHCPv4, DHCPv6 & FHRP)",
       "shortExamTitle": "Mod 8 • Modules 7–9: DHCP & FHRP",
@@ -7645,6 +7844,7 @@
     },
     {
       "id": "ccna2-q172",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 12 • Modules 10–13: L2 Security & WLANs",
@@ -7683,6 +7883,7 @@
     },
     {
       "id": "ccna2-q173",
+      "courseId": "ccna2",
       "examId": "srwe-block-5-6",
       "examTitle": "Modules 5 – 6: Redundant Networks (STP & EtherChannel)",
       "shortExamTitle": "Mod 5 • Modules 5–6: STP & EtherChannel",
@@ -7731,6 +7932,7 @@
     },
     {
       "id": "ccna2-q174",
+      "courseId": "ccna2",
       "examId": "srwe-block-10-13",
       "examTitle": "Modules 10 – 13: L2 Security and WLANs",
       "shortExamTitle": "Mod 13 • Modules 10–13: L2 Security & WLANs",

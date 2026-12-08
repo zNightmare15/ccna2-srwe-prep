@@ -67,7 +67,9 @@ export function ContentBlocksView({ blocks, onOpenImage }: ContentBlocksViewProp
                   <thead>
                     <tr>
                       {block.headers.map((h, hIdx) => (
-                        <th key={hIdx}>{h}</th>
+                        <th key={hIdx} scope="col">
+                          {h}
+                        </th>
                       ))}
                     </tr>
                   </thead>

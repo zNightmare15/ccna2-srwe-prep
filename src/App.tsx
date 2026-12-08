@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import type {
   ActiveSession,
+  CourseId,
   ExamAttemptSummary,
   Question,
   QuestionBankPayload,
@@ -20,9 +21,11 @@ import {
   getMistakeQueue,
   loadActiveSession,
   loadProgress,
+  loadSelectedCourse,
   recordQuestionAttempt,
   resetAllProgress,
   saveActiveSession,
+  saveSelectedCourse,
   toggleBookmark,
 } from './services/storageService';
 import { DashboardView } from './components/DashboardView';
@@ -45,13 +48,15 @@ function shuffleArray<T>(items: T[]): T[] {
 }
 
 export function App() {
-  const [bank, setBank] = useState<QuestionBankPayload | null>(null);
+  const [courseId, setCourseId] = useState<CourseId>(() => loadSelectedCourse());
+  const [banks, setBanks] = useState<Partial<Record<CourseId, QuestionBankPayload>>>({});
   const [loadingError, setLoadingError] = useState<string | null>(null);
   const [tab, setTab] = useState<MainTab>('hub');
   const [progress, setProgress] = useState<UserProgressStore>(() => loadProgress());
-  const [activeSession, setActiveSession] = useState<ActiveSession | null>(() =>
-    loadActiveSession()
-  );
+  const [activeSessions, setActiveSessions] = useState<Record<CourseId, ActiveSession | null>>(() => ({
+    ccna2: loadActiveSession('ccna2'),
+    ccna3: loadActiveSession('ccna3'),
+  }));
   const [completedSummary, setCompletedSummary] = useState<{
     summary: ExamAttemptSummary;
     session: ActiveSession;
@@ -65,18 +70,25 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch('./data/question-bank.json')
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<QuestionBankPayload>;
-      })
-      .then((data) => {
-        if (!cancelled) setBank(data);
+    Promise.all([
+      fetch('./data/ccna2-bank.json').then((r) => {
+        if (!r.ok) throw new Error(`CCNA 2 bank HTTP ${r.status}`);
+        return r.json() as Promise<QuestionBankPayload>;
+      }),
+      fetch('./data/ccna3-bank.json').then((r) => {
+        if (!r.ok) throw new Error(`CCNA 3 bank HTTP ${r.status}`);
+        return r.json() as Promise<QuestionBankPayload>;
+      }),
+    ])
+      .then(([ccna2, ccna3]) => {
+        if (!cancelled) {
+          setBanks({ ccna2, ccna3 });
+        }
       })
       .catch((err: unknown) => {
         if (!cancelled) {
           setLoadingError(
-            err instanceof Error ? err.message : 'Unable to load question-bank.json'
+            err instanceof Error ? err.message : 'Unable to load CCNA question banks'
           );
         }
       });
@@ -85,14 +97,38 @@ export function App() {
     };
   }, []);
 
+  const bank = banks[courseId] ?? null;
+  const activeSession = activeSessions[courseId];
+
+  // Dynamic SPA document title update on course/view change
+  useEffect(() => {
+    const courseName = courseId === 'ccna3' ? 'CCNA 3 // ENSA v7.0' : 'CCNA 2 // SRWE v7.0';
+    const viewLabels: Record<MainTab, string> = {
+      hub: 'Workbench',
+      session: 'Active Session',
+      summary: 'Score Report',
+      explorer: 'Question Bank',
+      history: 'Session Log',
+    };
+    document.title = `${viewLabels[tab]} — ${courseName}`;
+  }, [courseId, tab]);
+
+  const handleSelectCourse = useCallback((nextCourse: CourseId) => {
+    setCourseId(nextCourse);
+    saveSelectedCourse(nextCourse);
+    setTab((prev) => (prev === 'session' || prev === 'summary' ? 'hub' : prev));
+  }, []);
+
   const questionsById = useMemo(() => {
     const map: Record<string, Question> = {};
-    if (!bank) return map;
-    for (const q of bank.questions) {
-      map[q.id] = q;
+    for (const b of Object.values(banks)) {
+      if (!b) continue;
+      for (const q of b.questions) {
+        map[q.id] = q;
+      }
     }
     return map;
-  }, [bank]);
+  }, [banks]);
 
   const handleOpenImage = useCallback((src: string, alt: string) => {
     setLightbox({ src, alt });
@@ -103,7 +139,7 @@ export function App() {
   }, []);
 
   const handleUpdateSession = useCallback((next: ActiveSession) => {
-    setActiveSession(next);
+    setActiveSessions((prev) => ({ ...prev, [next.courseId]: next }));
     saveActiveSession(next);
   }, []);
 
@@ -117,6 +153,7 @@ export function App() {
 
   const startSessionWithQuestions = useCallback(
     (
+      targetCourseId: CourseId,
       pool: Question[],
       mode: StudyMode,
       title: string,
@@ -146,6 +183,7 @@ export function App() {
 
       const session: ActiveSession = {
         id: `sess-${Date.now()}`,
+        courseId: targetCourseId,
         mode,
         title,
         questionIds: orderedQuestions.map((q) => q.id),
@@ -158,7 +196,7 @@ export function App() {
         examFilterIds,
       };
 
-      setActiveSession(session);
+      setActiveSessions((prev) => ({ ...prev, [targetCourseId]: session }));
       saveActiveSession(session);
       setTab('session');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -208,13 +246,14 @@ export function App() {
       if (sliced.length === 0) return;
 
       const modeNames: Record<StudyMode, string> = {
-        practice: 'Interactive Practice',
-        exam: 'CCNA 2 Exam Simulation',
-        mistakes: 'Smart Mistake Drill',
-        bookmarks: 'Bookmarked Review',
+        practice: `${bank.shortCode} Practice`,
+        exam: `${bank.shortCode} Exam Simulation`,
+        mistakes: `${bank.shortCode} Mistake Drill`,
+        bookmarks: `${bank.shortCode} Bookmarked Review`,
       };
 
       startSessionWithQuestions(
+        courseId,
         sliced,
         config.mode,
         modeNames[config.mode],
@@ -223,7 +262,7 @@ export function App() {
         config.examIds
       );
     },
-    [bank, progress.stats, startSessionWithQuestions]
+    [bank, courseId, progress.stats, startSessionWithQuestions]
   );
 
   const handleFinishSession = useCallback(
@@ -247,7 +286,6 @@ export function App() {
         );
         if (isCorrect) correctCount += 1;
 
-        // If Exam mode (or unchecked Practice question that user answered), record stat
         const hadUserInput =
           ans.selectedOptionIds.length > 0 ||
           Object.keys(ans.matchingAnswers).length > 0;
@@ -272,6 +310,7 @@ export function App() {
 
       const summary: ExamAttemptSummary = {
         id: `att-${finishedAt}`,
+        courseId: finalSession.courseId,
         mode: finalSession.mode,
         title: finalSession.title,
         startedAt: finalSession.startedAt,
@@ -291,8 +330,8 @@ export function App() {
         answers: updatedAnswers,
       };
 
-      clearActiveSession();
-      setActiveSession(null);
+      clearActiveSession(finalSession.courseId);
+      setActiveSessions((prev) => ({ ...prev, [finalSession.courseId]: null }));
       setCompletedSummary({ summary, session: gradedSession });
       setTab('summary');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -304,57 +343,90 @@ export function App() {
     (failedIds: string[]) => {
       const pool = failedIds.map((id) => questionsById[id]).filter(Boolean);
       if (pool.length === 0) return;
+      const targetCourse = completedSummary?.session.courseId ?? courseId;
+      const label = targetCourse === 'ccna3' ? 'CCNA 3 (ENSA)' : 'CCNA 2 (SRWE)';
       startSessionWithQuestions(
+        targetCourse,
         pool,
         'mistakes',
-        'Immediate Mistake Drill',
+        `${label} Immediate Mistake Drill`,
         null,
         true,
         []
       );
     },
-    [questionsById, startSessionWithQuestions]
+    [completedSummary, courseId, questionsById, startSessionWithQuestions]
   );
 
   return (
     <div className="app-shell">
+      <a href="#main-content" className="skip-link visually-hidden">
+        Skip to main content
+      </a>
+
       <header className="app-navbar">
         <div className="navbar-inner">
-          <button
-            type="button"
-            className="brand-btn"
-            onClick={() => setTab('hub')}
-          >
-            <span className="brand-led" aria-hidden="true" />
-            <span className="brand-text">
-              <strong>CCNA2 // SRWE</strong>
-              <small>v7.0 EXAM WORKBENCH</small>
-            </span>
-          </button>
+          <div className="navbar-left">
+            <button
+              type="button"
+              className="brand-btn"
+              onClick={() => setTab('hub')}
+            >
+              <span className="brand-led" aria-hidden="true" />
+              <span className="brand-text">
+                <strong>NETACAD // v7.0</strong>
+                <small>EXAM WORKBENCH</small>
+              </span>
+            </button>
+
+            <div className="course-switcher" role="group" aria-label="Select CCNA course">
+              <button
+                type="button"
+                className={`course-switch-btn ${courseId === 'ccna2' ? 'is-active' : ''}`}
+                aria-pressed={courseId === 'ccna2'}
+                onClick={() => handleSelectCourse('ccna2')}
+              >
+                <span className="cs-code">CCNA 2</span>
+                <span className="cs-sub">SRWE</span>
+              </button>
+              <button
+                type="button"
+                className={`course-switch-btn ${courseId === 'ccna3' ? 'is-active' : ''}`}
+                aria-pressed={courseId === 'ccna3'}
+                onClick={() => handleSelectCourse('ccna3')}
+              >
+                <span className="cs-code">CCNA 3</span>
+                <span className="cs-sub">ENSA</span>
+              </button>
+            </div>
+          </div>
 
           <nav className="primary-nav" aria-label="Primary">
             <button
               type="button"
+              aria-current={tab === 'hub' ? 'page' : undefined}
               className={`nav-link ${tab === 'hub' ? 'active' : ''}`}
               onClick={() => setTab('hub')}
             >
-              <Compass size={15} />
+              <Compass size={15} aria-hidden="true" />
               <span>WORKBENCH</span>
             </button>
             <button
               type="button"
+              aria-current={tab === 'explorer' ? 'page' : undefined}
               className={`nav-link ${tab === 'explorer' ? 'active' : ''}`}
               onClick={() => setTab('explorer')}
             >
-              <BookOpen size={15} />
-              <span>BANK [{bank?.totalQuestions ?? 179}]</span>
+              <BookOpen size={15} aria-hidden="true" />
+              <span>BANK [{bank?.totalQuestions ?? '…'}]</span>
             </button>
             <button
               type="button"
+              aria-current={tab === 'history' ? 'page' : undefined}
               className={`nav-link ${tab === 'history' ? 'active' : ''}`}
               onClick={() => setTab('history')}
             >
-              <History size={15} />
+              <History size={15} aria-hidden="true" />
               <span>LOG</span>
             </button>
           </nav>
@@ -363,39 +435,39 @@ export function App() {
             type="button"
             className="config-trigger settings-trigger"
             onClick={() => setSettingsOpen(true)}
-            aria-label="Appearance and cross-device sync settings"
+            aria-label="CONFIG — Appearance and device sync"
           >
-            <Settings size={15} />
+            <Settings size={15} aria-hidden="true" />
             <span>CONFIG</span>
           </button>
         </div>
       </header>
 
-      <main className="app-main">
+      <main id="main-content" tabIndex={-1} className="app-main">
         {loadingError && (
           <div className="empty-state-card">
-            <h2>Question Bank Not Loaded</h2>
+            <h1>Question Bank Not Loaded</h1>
             <p>{loadingError}</p>
           </div>
         )}
 
         {!bank && !loadingError && (
           <div className="loading-card">
-            <div className="spinner" />
-            <p>Loading CCNA 2 SRWE Question Bank &amp; Network Topologies...</p>
+            <div className="spinner" aria-hidden="true" />
+            <p>Loading CCNA 2 (SRWE) &amp; CCNA 3 (ENSA) Question Banks...</p>
           </div>
         )}
 
         {bank && tab === 'hub' && (
           <DashboardView
-            exams={bank.exams}
-            questions={bank.questions}
+            key={courseId}
+            bank={bank}
             progress={progress}
             activeSession={activeSession}
             onResumeSession={() => setTab('session')}
             onDiscardSession={() => {
-              clearActiveSession();
-              setActiveSession(null);
+              clearActiveSession(courseId);
+              setActiveSessions((prev) => ({ ...prev, [courseId]: null }));
             }}
             onStartSession={handleStartSession}
           />
@@ -428,6 +500,7 @@ export function App() {
 
         {bank && tab === 'explorer' && (
           <BankExplorerView
+            key={courseId}
             exams={bank.exams}
             questions={bank.questions}
             progress={progress}
@@ -439,39 +512,42 @@ export function App() {
         {bank && tab === 'history' && <HistoryView history={progress.history} />}
       </main>
 
-      {/* Mobile Bottom Tab Bar */}
-      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+      {/* Mobile Bottom Navigation */}
+      <nav className="mobile-bottom-nav" aria-label="Mobile">
         <button
           type="button"
+          aria-current={tab === 'hub' || tab === 'session' ? 'page' : undefined}
           className={`mob-nav-item ${tab === 'hub' || tab === 'session' ? 'active' : ''}`}
           onClick={() => setTab(activeSession && tab === 'session' ? 'session' : 'hub')}
         >
-          <Compass size={19} />
-          <span>Study</span>
+          <Compass size={19} aria-hidden="true" />
+          <span>WORKBENCH</span>
         </button>
         <button
           type="button"
+          aria-current={tab === 'explorer' ? 'page' : undefined}
           className={`mob-nav-item ${tab === 'explorer' ? 'active' : ''}`}
           onClick={() => setTab('explorer')}
         >
-          <BookOpen size={19} />
-          <span>Bank ({bank?.totalQuestions ?? 0})</span>
+          <BookOpen size={19} aria-hidden="true" />
+          <span>BANK [{bank?.totalQuestions ?? 0}]</span>
         </button>
         <button
           type="button"
+          aria-current={tab === 'history' ? 'page' : undefined}
           className={`mob-nav-item ${tab === 'history' ? 'active' : ''}`}
           onClick={() => setTab('history')}
         >
-          <History size={19} />
-          <span>History</span>
+          <History size={19} aria-hidden="true" />
+          <span>LOG</span>
         </button>
         <button
           type="button"
           className="mob-nav-item"
           onClick={() => setSettingsOpen(true)}
         >
-          <Settings size={19} />
-          <span>Sync</span>
+          <Settings size={19} aria-hidden="true" />
+          <span>CONFIG</span>
         </button>
       </nav>
 
@@ -486,7 +562,10 @@ export function App() {
         onClose={() => setSettingsOpen(false)}
         progress={progress}
         onProgressChange={(next) => setProgress(next)}
-        onResetAll={() => setProgress(resetAllProgress())}
+        onResetAll={() => {
+          setProgress(resetAllProgress());
+          setActiveSessions({ ccna2: null, ccna3: null });
+        }}
       />
     </div>
   );

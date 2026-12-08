@@ -156,6 +156,38 @@ input {
   font: inherit;
 }
 
+:where(a:any-link, button, select, input):focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 0.85rem;
+  background: var(--brand);
+  color: var(--brand-ink);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
 /* Native <dialog> rules per modern-web-guidance */
 dialog:modal {
   overscroll-behavior: contain;
@@ -192,11 +224,75 @@ dialog::backdrop {
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 1.25rem;
-  height: 54px;
+  min-height: 56px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
   gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.course-switcher {
+  display: inline-flex;
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+
+.course-switch-btn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.34rem 0.72rem;
+  min-block-size: 32px;
+  border: none;
+  border-right: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  cursor: pointer;
+  position: relative;
+  transition: background 0.12s, color 0.12s;
+}
+
+.course-switch-btn:last-child {
+  border-right: none;
+}
+
+.course-switch-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+}
+
+.course-switch-btn.is-active {
+  background: var(--text-primary);
+  color: var(--bg-surface);
+}
+
+.course-switch-btn.is-active::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--brand);
+}
+
+.cs-code {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.cs-sub {
+  font-size: 0.66rem;
+  opacity: 0.82;
+  letter-spacing: 0.05em;
 }
 
 .brand-btn {
@@ -710,14 +806,16 @@ dialog::backdrop {
 }
 
 .seg-tab {
+  position: relative;
   border: none;
   border-right: 1px solid var(--border-subtle);
   background: var(--bg-canvas);
   color: var(--text-secondary);
-  padding: 0.32rem 0.7rem;
+  padding: 0.36rem 0.72rem;
+  min-block-size: 30px;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.04em;
   cursor: pointer;
 }
@@ -726,10 +824,18 @@ dialog::backdrop {
   border-right: none;
 }
 
+.seg-tab[aria-selected='true'],
 .seg-tab.active {
-  background: var(--text-primary);
-  color: var(--bg-surface);
-  font-weight: 600;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.seg-tab[aria-selected='true']::after,
+.seg-tab.active::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--brand);
 }
 
 .syllabus-section {

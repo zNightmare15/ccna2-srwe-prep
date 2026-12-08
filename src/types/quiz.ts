@@ -1,3 +1,5 @@
+export type CourseId = 'ccna2' | 'ccna3';
+
 export type QuestionType = 'single' | 'multiple' | 'matching';
 
 export type ContentBlock =
@@ -32,6 +34,7 @@ export interface ExamSourceMeta {
 
 export interface Question {
   id: string;
+  courseId?: CourseId;
   examId: string;
   examTitle: string;
   shortExamTitle: string;
@@ -51,7 +54,13 @@ export interface Question {
 
 export interface QuestionBankPayload {
   generatedAt: string;
+  courseId: CourseId;
+  code: string;
+  shortCode: string;
+  kicker: string;
+  heading: string;
   courseTitle: string;
+  moduleNames: Record<string, string>;
   totalQuestions: number;
   totalImages: number;
   exams: ExamSourceMeta[];
@@ -72,6 +81,7 @@ export interface QuestionStat {
 
 export interface ExamAttemptSummary {
   id: string;
+  courseId?: CourseId;
   mode: StudyMode;
   title: string;
   startedAt: number;
@@ -94,6 +104,7 @@ export interface ActiveSessionAnswer {
 
 export interface ActiveSession {
   id: string;
+  courseId: CourseId;
   mode: StudyMode;
   title: string;
   questionIds: string[];

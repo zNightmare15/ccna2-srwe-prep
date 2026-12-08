@@ -1,17 +1,15 @@
-import { useMemo, useState } from 'react';
+import { useId, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, Check, RotateCcw } from 'lucide-react';
 import type {
   ActiveSession,
-  ExamSourceMeta,
-  Question,
+  QuestionBankPayload,
   StudyMode,
   UserProgressStore,
 } from '../types/quiz';
 import { getMistakeQueue } from '../services/storageService';
 
 interface DashboardViewProps {
-  exams: ExamSourceMeta[];
-  questions: Question[];
+  bank: QuestionBankPayload;
   progress: UserProgressStore;
   activeSession: ActiveSession | null;
   onResumeSession: () => void;
@@ -27,34 +25,20 @@ interface DashboardViewProps {
   }) => void;
 }
 
-const MODULE_NAMES: Record<number, string> = {
-  1: 'Basic Device Configuration',
-  2: 'Switching Concepts',
-  3: 'VLANs',
-  4: 'Inter-VLAN Routing',
-  5: 'STP Concepts',
-  6: 'EtherChannel',
-  7: 'DHCPv4',
-  8: 'SLAAC & DHCPv6',
-  9: 'FHRP Concepts',
-  10: 'LAN Security Concepts',
-  11: 'Switch Security Configuration',
-  12: 'WLAN Concepts',
-  13: 'WLAN Configuration',
-  14: 'Routing Concepts',
-  15: 'IP Static Routing',
-  16: 'Troubleshoot Static & Default Routes',
-};
-
 export function DashboardView({
-  exams,
-  questions,
+  bank,
   progress,
   activeSession,
   onResumeSession,
   onDiscardSession,
   onStartSession,
 }: DashboardViewProps) {
+  const { exams, questions, moduleNames, kicker, heading, shortCode } = bank;
+  const blocksTabId = useId();
+  const modulesTabId = useId();
+  const blocksTabRef = useRef<HTMLButtonElement>(null);
+  const modulesTabRef = useRef<HTMLButtonElement>(null);
+
   const [selectedMode, setSelectedMode] = useState<StudyMode>('practice');
   const [selectedExamIds, setSelectedExamIds] = useState<string[]>([]);
   const [selectedModules, setSelectedModules] = useState<number[]>([]);
@@ -64,6 +48,8 @@ export function DashboardView({
   const [timeLimitMinutes, setTimeLimitMinutes] = useState<number>(75);
   const [shuffle, setShuffle] = useState<boolean>(true);
   const [copiedShare, setCopiedShare] = useState<boolean>(false);
+
+  const totalModuleCount = Object.keys(moduleNames).length;
 
   const mistakeQueue = useMemo(
     () => getMistakeQueue(questions, progress.stats),
@@ -154,13 +140,30 @@ export function DashboardView({
     );
   };
 
+  const handleTabKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      const next = filterTab === 'blocks' ? 'modules' : 'blocks';
+      setFilterTab(next);
+      (next === 'blocks' ? blocksTabRef.current : modulesTabRef.current)?.focus();
+    } else if (e.key === 'Home') {
+      e.preventDefault();
+      setFilterTab('blocks');
+      blocksTabRef.current?.focus();
+    } else if (e.key === 'End') {
+      e.preventDefault();
+      setFilterTab('modules');
+      modulesTabRef.current?.focus();
+    }
+  };
+
   const handleShareLink = async () => {
     const shareUrl = window.location.href;
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'CCNA 2 v7.0 (SRWE) Exam Workbench',
-          text: 'CCNA 2 SRWE Final Exam Question Bank (179 items + topologies)',
+          title: `${shortCode} v7.0 Exam Workbench`,
+          text: `${shortCode} Final Exam Question Bank (${questions.length} items + topologies)`,
           url: shareUrl,
         });
         return;
@@ -200,18 +203,18 @@ export function DashboardView({
       <section className="masthead-sheet">
         <div className="masthead-top">
           <div>
-            <p className="mono-kicker">CISCO NETACAD // SWITCHING, ROUTING &amp; WIRELESS ESSENTIALS</p>
-            <h1 className="masthead-title">CCNA 2 v7.0 Final Exam Bank</h1>
+            <p className="mono-kicker">{kicker}</p>
+            <h1 className="masthead-title">{heading}</h1>
           </div>
           <button type="button" className="btn btn-secondary mono-btn" onClick={handleShareLink}>
             <span>{copiedShare ? 'COPIED URL' : 'SHARE LINK'}</span>
-            <ArrowUpRight size={15} />
+            <ArrowUpRight size={15} aria-hidden="true" />
           </button>
         </div>
 
         <div className="telemetry-strip">
           <div className="telemetry-cell">
-            <span className="telemetry-label">TOTAL ITEMS</span>
+            <span className="telemetry-label">COURSE ITEMS</span>
             <strong className="telemetry-val">{questions.length}</strong>
           </div>
           <div className="telemetry-cell">
@@ -399,7 +402,7 @@ export function DashboardView({
 
           <div className="launch-box">
             <div className="pool-readout">
-              <span>SELECTED POOL</span>
+              <span>SELECTED POOL ({shortCode.toUpperCase()})</span>
               <strong>{matchingPoolCount} ITEMS</strong>
             </div>
             {matchingPoolCount === 0 && (
@@ -420,7 +423,7 @@ export function DashboardView({
               <span>
                 START {selectedMode.toUpperCase()} ({launchCount} ITEMS)
               </span>
-              <span>→</span>
+              <span aria-hidden="true">→</span>
             </button>
           </div>
         </section>
@@ -433,34 +436,45 @@ export function DashboardView({
               <h2>SYLLABUS FILTER</h2>
             </div>
 
-            <div className="seg-tabs" role="tablist">
+            <div
+              className="seg-tabs"
+              role="tablist"
+              aria-label="Syllabus grouping"
+              onKeyDown={handleTabKeyDown}
+            >
               <button
+                ref={blocksTabRef}
+                id={blocksTabId}
                 type="button"
                 role="tab"
                 aria-selected={filterTab === 'blocks'}
-                className={`seg-tab ${filterTab === 'blocks' ? 'active' : ''}`}
+                tabIndex={filterTab === 'blocks' ? 0 : -1}
+                className="seg-tab"
                 onClick={() => setFilterTab('blocks')}
               >
-                5 BLOCKS
+                {exams.length} BLOCKS
               </button>
               <button
+                ref={modulesTabRef}
+                id={modulesTabId}
                 type="button"
                 role="tab"
                 aria-selected={filterTab === 'modules'}
-                className={`seg-tab ${filterTab === 'modules' ? 'active' : ''}`}
+                tabIndex={filterTab === 'modules' ? 0 : -1}
+                className="seg-tab"
                 onClick={() => setFilterTab('modules')}
               >
-                16 MODULES
+                {totalModuleCount} MODULES
               </button>
             </div>
           </header>
 
-          {filterTab === 'blocks' ? (
+          <div role="tabpanel" aria-labelledby={blocksTabId} hidden={filterTab !== 'blocks'}>
             <div className="syllabus-section">
               <div className="syllabus-bar">
                 <span className="syllabus-hint">
                   {selectedExamIds.length === 0
-                    ? 'All 5 SRWE blocks included (click rows to isolate)'
+                    ? `All ${exams.length} ${shortCode} blocks included (click rows to isolate)`
                     : `${selectedExamIds.length} block(s) isolated`}
                 </span>
                 {selectedExamIds.length > 0 && (
@@ -469,7 +483,7 @@ export function DashboardView({
                     className="reset-link"
                     onClick={() => setSelectedExamIds([])}
                   >
-                    <RotateCcw size={12} /> Clear
+                    <RotateCcw size={12} aria-hidden="true" /> Clear
                   </button>
                 )}
               </div>
@@ -484,21 +498,28 @@ export function DashboardView({
                     <button
                       key={exam.id}
                       type="button"
+                      aria-pressed={active}
                       className={`syllabus-row ${active ? 'is-active' : ''}`}
                       onClick={() => toggleExamId(exam.id)}
                     >
                       <span className="syl-code">{rangeCode}</span>
-                      <span className="syl-name">{exam.title.replace(/^Modules\s+\d+\s*[–-]\s*\d+:\s*/i, '')}</span>
+                      <span className="syl-name">
+                        {exam.title.replace(/^Modules\s+\d+\s*[–-]\s*\d+:\s*/i, '')}
+                      </span>
                       <span className="syl-counts">
                         {exam.questionCount} Q · {exam.imageCount} EXH
                       </span>
-                      <span className="syl-check">{active ? <Check size={14} /> : null}</span>
+                      <span className="syl-check" aria-hidden="true">
+                        {active ? <Check size={14} /> : null}
+                      </span>
                     </button>
                   );
                 })}
               </div>
             </div>
-          ) : (
+          </div>
+
+          <div role="tabpanel" aria-labelledby={modulesTabId} hidden={filterTab !== 'modules'}>
             <div className="syllabus-section">
               <div className="syllabus-bar">
                 <div className="preset-pills">
@@ -509,34 +530,24 @@ export function DashboardView({
                   >
                     ALL
                   </button>
-                  <button
-                    type="button"
-                    className="chip-btn"
-                    onClick={() => setSelectedModules([1, 2, 3, 4])}
-                  >
-                    M01–04
-                  </button>
-                  <button
-                    type="button"
-                    className="chip-btn"
-                    onClick={() => setSelectedModules([5, 6, 7, 8, 9])}
-                  >
-                    M05–09
-                  </button>
-                  <button
-                    type="button"
-                    className="chip-btn"
-                    onClick={() => setSelectedModules([10, 11, 12, 13])}
-                  >
-                    M10–13
-                  </button>
-                  <button
-                    type="button"
-                    className="chip-btn"
-                    onClick={() => setSelectedModules([14, 15, 16])}
-                  >
-                    M14–16
-                  </button>
+                  {exams.map((exam) => {
+                    const code = `M${String(exam.modules[0]).padStart(2, '0')}–${String(
+                      exam.modules[exam.modules.length - 1]
+                    ).padStart(2, '0')}`;
+                    const isExact =
+                      selectedModules.length === exam.modules.length &&
+                      exam.modules.every((m) => selectedModules.includes(m));
+                    return (
+                      <button
+                        key={exam.id}
+                        type="button"
+                        className={`chip-btn ${isExact ? 'active' : ''}`}
+                        onClick={() => setSelectedModules(exam.modules)}
+                      >
+                        {code}
+                      </button>
+                    );
+                  })}
                 </div>
                 {selectedModules.length > 0 && (
                   <button
@@ -544,13 +555,13 @@ export function DashboardView({
                     className="reset-link"
                     onClick={() => setSelectedModules([])}
                   >
-                    <RotateCcw size={12} /> Clear
+                    <RotateCcw size={12} aria-hidden="true" /> Clear
                   </button>
                 )}
               </div>
 
               <div className="module-matrix">
-                {Object.entries(MODULE_NAMES).map(([numStr, label]) => {
+                {Object.entries(moduleNames).map(([numStr, label]) => {
                   const num = Number(numStr);
                   const active = selectedModules.includes(num);
                   const cnt = moduleCounts[num] ?? 0;
@@ -558,6 +569,7 @@ export function DashboardView({
                     <button
                       key={num}
                       type="button"
+                      aria-pressed={active}
                       className={`matrix-cell ${active ? 'is-active' : ''}`}
                       onClick={() => toggleModuleNum(num)}
                     >
@@ -571,7 +583,7 @@ export function DashboardView({
                 })}
               </div>
             </div>
-          )}
+          </div>
         </section>
       </div>
     </div>

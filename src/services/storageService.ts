@@ -1,5 +1,6 @@
 import type {
   ActiveSession,
+  CourseId,
   ExamAttemptSummary,
   Question,
   QuestionOption,
@@ -8,7 +9,42 @@ import type {
 } from '../types/quiz';
 
 const PROGRESS_KEY = 'ccna2_srwe_progress_v1';
-const ACTIVE_SESSION_KEY = 'ccna2_srwe_active_session_v1';
+const LEGACY_SESSION_KEY = 'ccna2_srwe_active_session_v1';
+const COURSE_PREF_KEY = 'ccna_selected_course_v1';
+
+function sessionKeyForCourse(courseId: CourseId): string {
+  return `ccna_active_session_${courseId}_v1`;
+}
+
+export function loadSelectedCourse(): CourseId {
+  if (typeof window !== 'undefined') {
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get('course')?.toLowerCase();
+    if (fromUrl === 'ccna2' || fromUrl === 'ccna3') {
+      return fromUrl;
+    }
+  }
+  try {
+    const saved = localStorage.getItem(COURSE_PREF_KEY);
+    if (saved === 'ccna2' || saved === 'ccna3') return saved;
+  } catch {
+    // Ignore
+  }
+  return 'ccna2';
+}
+
+export function saveSelectedCourse(courseId: CourseId): void {
+  try {
+    localStorage.setItem(COURSE_PREF_KEY, courseId);
+  } catch {
+    // Ignore
+  }
+  if (typeof window !== 'undefined') {
+    const url = new URL(window.location.href);
+    url.searchParams.set('course', courseId);
+    window.history.replaceState(null, '', url.toString());
+  }
+}
 
 const defaultProgress = (): UserProgressStore => ({
   version: 1,
@@ -58,10 +94,7 @@ export function recordQuestionAttempt(
 
   const nextStreak = isCorrect ? existing.streak + 1 : 0;
   const nextWrong = isCorrect ? existing.wrong : existing.wrong + 1;
-  // A previously failed question requires 2 consecutive correct answers to be marked mastered
-  const nextMastered = isCorrect
-    ? nextWrong === 0 || nextStreak >= 2
-    : false;
+  const nextMastered = isCorrect ? nextWrong === 0 || nextStreak >= 2 : false;
 
   const updated: UserProgressStore = {
     ...store,
@@ -119,7 +152,7 @@ export function appendExamHistory(
 ): UserProgressStore {
   const updated: UserProgressStore = {
     ...store,
-    history: [summary, ...store.history].slice(0, 50),
+    history: [summary, ...store.history].slice(0, 80),
   };
   saveProgress(updated);
   return updated;
@@ -128,15 +161,26 @@ export function appendExamHistory(
 export function resetAllProgress(): UserProgressStore {
   const fresh = defaultProgress();
   saveProgress(fresh);
-  clearActiveSession();
+  clearActiveSession('ccna2');
+  clearActiveSession('ccna3');
   return fresh;
 }
 
-export function loadActiveSession(): ActiveSession | null {
+export function loadActiveSession(courseId: CourseId): ActiveSession | null {
   try {
-    const raw = localStorage.getItem(ACTIVE_SESSION_KEY);
-    if (!raw) return null;
-    return JSON.parse(raw) as ActiveSession;
+    const raw = localStorage.getItem(sessionKeyForCourse(courseId));
+    if (raw) {
+      const parsed = JSON.parse(raw) as ActiveSession;
+      return { ...parsed, courseId };
+    }
+    if (courseId === 'ccna2') {
+      const legacy = localStorage.getItem(LEGACY_SESSION_KEY);
+      if (legacy) {
+        const parsed = JSON.parse(legacy) as ActiveSession;
+        return { ...parsed, courseId: 'ccna2' };
+      }
+    }
+    return null;
   } catch {
     return null;
   }
@@ -144,15 +188,18 @@ export function loadActiveSession(): ActiveSession | null {
 
 export function saveActiveSession(session: ActiveSession): void {
   try {
-    localStorage.setItem(ACTIVE_SESSION_KEY, JSON.stringify(session));
+    localStorage.setItem(sessionKeyForCourse(session.courseId), JSON.stringify(session));
   } catch {
     // Ignore storage quota issues
   }
 }
 
-export function clearActiveSession(): void {
+export function clearActiveSession(courseId: CourseId): void {
   try {
-    localStorage.removeItem(ACTIVE_SESSION_KEY);
+    localStorage.removeItem(sessionKeyForCourse(courseId));
+    if (courseId === 'ccna2') {
+      localStorage.removeItem(LEGACY_SESSION_KEY);
+    }
   } catch {
     // Ignore
   }
